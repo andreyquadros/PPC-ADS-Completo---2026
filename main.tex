@@ -1,0 +1,146 @@
+\documentclass[12pt,a4paper]{report}
+
+% ---------------- Codificação e idioma ----------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+
+% ---------------- Tipografia e layout -----------------
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+% ---------------- Tabelas -----------------------------
+\usepackage{array,booktabs,longtable,tabularx,multirow}
+\usepackage[table]{xcolor}
+\definecolor{lightgray}{RGB}{242,242,242}
+\rowcolors{2}{white}{lightgray}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% ---------------- Links -------------------------------
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=blue}
+
+% ---------------- Listas ------------------------------
+\usepackage{enumitem}
+\setlist{nosep}
+
+% ---------------- Helpers -----------------------------
+\newcommand{\ch}[1]{#1\,h}
+\newcommand{\placeholder}[1]{\textit{\color{gray}(#1)}}
+
+% --------- Títulos do corpo (CAIXA ALTA) --------------
+\usepackage{titlesec}
+\usepackage{textcase}
+\titleformat{\chapter}[hang]{\bfseries\Large}{\thechapter}{1em}{\MakeTextUppercase}
+\titleformat{\section}[hang]{\bfseries\large}{\thesection}{1em}{\MakeTextUppercase}
+\titleformat{\subsection}[hang]{\bfseries}{\thesubsection}{1em}{\MakeTextUppercase}
+% subsubsection: sem caixa-alta e sem negrito
+\titleformat{\subsubsection}[hang]{\normalfont}{\thesubsubsection}{1em}{}
+
+% Numerar e incluir subsubseções no sumário (2.4.1 etc.)
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+% -------------- Sumário (estilo) ----------------------
+\usepackage{tocloft}
+\renewcommand{\cfttoctitlefont}{\bfseries\MakeTextUppercase} % título "SUMÁRIO"
+\renewcommand{\cftchapfont}{\bfseries\MakeTextUppercase}     % capítulos: CAIXA ALTA + negrito
+\renewcommand{\cftchappagefont}{\bfseries}                   % páginas dos capítulos: negrito
+\renewcommand{\cftsecfont}{\MakeTextUppercase}               % seções: CAIXA ALTA
+\renewcommand{\cftsubsecfont}{\MakeTextUppercase}            % subseções: CAIXA ALTA
+\renewcommand{\cftsubsubsecfont}{}                           % subsub: normal (sem caixa-alta/negrito)
+
+% ---------- QUADROS: CONFIGURAÇÃO CORRIGIDA ----------
+\usepackage{newfloat}
+\usepackage{caption}
+\usepackage{chngcntr}
+
+% Float "Quadro" - CONFIGURAÇÃO SIMPLIFICADA
+\DeclareFloatingEnvironment[
+    fileext=loq,
+    placement=!htbp,
+    name=Quadro
+]{quadro}
+
+% Numeração global (sem resetar por capítulo)
+\counterwithout{quadro}{chapter}
+
+% Configuração de caption SIMPLIFICADA
+\captionsetup[quadro]{
+    position=top,
+    justification=raggedright,
+    singlelinecheck=false,
+    labelfont=normalfont
+}
+
+% Comando para Lista de Quadros - VERSÃO ALTERNATIVA
+\makeatletter
+\newcommand{\ListaDeQuadros}{%
+    \cleardoublepage
+    \phantomsection
+    %\addcontentsline{toc}{section}{\MakeTextUppercase{Lista de Quadros}}%
+    \chapter*{\MakeTextUppercase{Lista de Quadros}}
+    \@starttoc{loq}%
+}
+\makeatother
+
+% ======================================================
+\begin{document}
+
+% --------------------- CAPA ---------------------------
+\begin{titlepage}
+  \centering
+  \vspace*{2cm}
+  {\Large\textbf{MINISTÉRIO DA EDUCAÇÃO}\\[0.1cm]
+  \textbf{SECRETARIA DE EDUCAÇÃO SUPERIOR}}\\[0.6cm]
+  {\Large\textbf{INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE RONDÔNIA}}\\[0.25cm]
+  {\large Campus Ariquemes}\\[2.2cm]
+  {\LARGE\textbf{PROJETO PEDAGÓGICO DO CURSO (PPC)}}\\[0.35cm]
+  {\Large\textbf{CURSO SUPERIOR EM TECNOLOGIA}\\[0.1cm]
+  \textbf{ANÁLISE E DESENVOLVIMENTO DE SISTEMAS}}\\[1.2cm]
+  {\large Modalidade: Presencial \quad|\quad Turno: Noturno}\\[0.1cm]
+  {\large Integralização: Mín. 3 anos \quad Máx. 6 anos}\\[0.1cm]
+  {\large Entrada: Anual \quad|\quad Carga Horária Total: \textbf{2.400 horas-relógio} (\textbf{2.880 horas-aula})}\\[2.4cm]
+  {\large Ariquemes -- RO}\\[0.2cm]
+  {\large \today}
+\end{titlepage}
+
+\input{frontmatter/contracapa}
+\input{frontmatter/comissao}
+
+% ----------------- SUMÁRIO + LISTA DE QUADROS --------
+\pagenumbering{arabic}
+\tableofcontents
+\ListaDeQuadros  % (gera a LOQ e insere como 1º item do sumário)
+
+% ===================== CONTEÚDO =======================
+\include{sections/01_dados_da_instituicao}
+\include{sections/04_historico_da_instituicao}
+\include{sections/05_identificacao_do_curso}
+\include{sections/06_total_de_vagas}
+\include{sections/07_justificativa}
+\include{sections/08_publico_alvo_e_forma_de_ingresso}
+\include{sections/09_objetivos}
+\include{sections/10_perfil_profissional_do_egresso_e_areas_de_atuacao}
+\include{sections/11_concepcao_metodologica}
+\include{sections/12_estrutura_curricular}
+\include{sections/13_avaliacao}
+\include{sections/14_pratica_profissional_tcc_e_atividades_complementares}
+\include{sections/15_requisitos_de_formacao}
+\include{sections/16_docentes_para_o_curso}
+\include{sections/17_politica_de_aperfeicoamento_qualificacao_e_atualizacao}
+\include{sections/18_coordenacao_do_curso}
+\include{sections/19_colegido_de_curso_e_nucleo_docente_estruturante_nde}
+\include{sections/20_assessoramentos_ao_curso}
+\include{sections/21_infraestrutura_fisica_e_recursos_materiais}
+\include{sections/22_acessibilidade}
+\include{sections/23_infraestrutura_de_informatica}
+\include{sections/24_biblioteca}
+
+\input{appendix_planos}
+
+\end{document}

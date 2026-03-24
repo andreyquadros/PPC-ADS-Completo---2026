@@ -1,0 +1,214 @@
+\appendix
+\chapter{Apêndice: Planos de Disciplina}
+
+% --- helper environment for each Plano
+\newcommand{\PlanoDisciplina}[7]{%
+\section*{#1 (\ch{#2})}
+\addcontentsline{toc}{section}{#1 (\ch{#2})}
+\textbf{Ementa:} #3
+
+\vspace{0.2cm}
+\textbf{Objetivos de aprendizagem:}
+\begin{itemize}
+#4
+\end{itemize}
+
+\textbf{Conteúdo Programático:}
+\begin{enumerate}
+#5
+\end{enumerate}
+
+\textbf{Metodologia:} #6
+
+\vspace{0.2cm}
+\textbf{Avaliação:} #7
+
+\vspace{0.2cm}
+\textbf{Bibliografia Básica (Minha Biblioteca):}
+\begin{itemize}
+\item Manzano, J. \textit{Algoritmos -- Lógica para Desenvolvimento de Programas}. Érica.
+\item Deitel, P.; Deitel, H. \textit{Java: Como Programar}. Pearson.
+\item Ziviani, N. \textit{Projeto de Algoritmos}. Cengage.
+\end{itemize}
+\textbf{Bibliografia Complementar:}
+\begin{itemize}
+\item Pressman, R. \textit{Engenharia de Software}. AMGH.
+\item Silberschatz, A. \textit{Sistemas de Banco de Dados}. Elsevier.
+\item Tanenbaum, A. \textit{Sistemas Operacionais Modernos}. Pearson.
+\end{itemize}
+\newpage
+}
+
+% --- 1º Semestre
+\PlanoDisciplina
+{Algoritmos e Lógica de Programação}{160}
+{Conceitos fundamentais de algoritmos, tipos de dados, estruturas de controle, modularização, vetores e matrizes; introdução à depuração e análise de complexidade.}
+{\item Desenvolver raciocínio lógico e habilidades de resolução de problemas.
+ \item Implementar algoritmos básicos em linguagem de programação.
+ \item Utilizar boas práticas de codificação e testes.}
+{\item Lógica proposicional e de predicados; fluxogramas e pseudocódigo.
+ \item Estruturas de seleção e repetição; funções e procedimentos.
+ \item Estruturas de dados básicas: vetores, matrizes e registros.
+ \item Entrada/saída e manipulação de arquivos simples.
+ \item Depuração, testes e noções de complexidade.}
+{Aulas expositivas dialogadas, listas de exercícios, laboratórios práticos semanais, projetos incrementais com revisão por pares.}
+{Avaliações práticas (40\%), provas (30\%), projetos/portfólio (20\%), participação (10\%).}
+
+\PlanoDisciplina
+{Fundamento de Tecnologia da Informação}{40}
+{Conceitos de TI, hardware, software, sistemas operacionais, redes e internet; panorama de carreiras e áreas de atuação.}
+{\item Compreender os fundamentos de TI e sua terminologia.
+ \item Reconhecer componentes de hardware e software.
+ \item Identificar áreas profissionais em TI.}
+{\item Arquitetura básica de computadores; periféricos.
+ \item Tipos de software; licenças e ética no uso.
+ \item Noções de redes, internet e serviços.
+ \item Segurança da informação: conceitos iniciais.
+ \item Carreiras, certificações e mercado de trabalho.}
+{Aulas expositivas, estudos de caso, seminários curtos.}
+{Provas objetivas (40\%), trabalhos (40\%), participação (20\%).}
+
+\PlanoDisciplina
+{Matemática Orientada a Computação Aplicada}{40}
+{Conjuntos, lógica, funções, matrizes, relações, combinatória e probabilidade básica aplicadas a computação.}
+{\item Aplicar conceitos matemáticos em problemas de computação.
+ \item Ler e construir demonstrações simples e argumentações lógicas.}
+{\item Conjuntos, relações e funções.
+ \item Lógica proposicional; tabelas-verdade.
+ \item Matrizes e sistemas lineares (noções).
+ \item Combinatória e probabilidade básica.}
+{Aulas expositivas, exercícios guiados, resolução de problemas.}
+{Provas (60\%), listas (30\%), participação (10\%).}
+
+\PlanoDisciplina
+{Comunicação e Expressão}{40}
+{Leitura e produção de textos técnico-científicos; normas ABNT; comunicação oral.}
+{\item Produzir textos técnicos com clareza e coesão.
+ \item Aplicar normas de formatação e referências.
+ \item Apresentar oralmente trabalhos com recursos audiovisuais.}
+{\item Gêneros acadêmicos; coesão e coerência.
+ \item Técnicas de leitura e fichamento.
+ \item Normas ABNT; citações e referências.
+ \item Apresentação oral e escrita científica.}
+{Oficinas de escrita, seminários e feedback formativo.}
+{Produções escritas (60\%), seminários (30\%), participação (10\%).}
+
+\PlanoDisciplina
+{Inglês Instrumental}{40}
+{Vocabulário técnico de TI; leitura de documentação; estratégias de leitura.}
+{\item Ler e compreender documentação técnica em inglês.
+ \item Ampliar vocabulário de TI.}
+{\item Técnicas de leitura (skimming/scanning).
+ \item Vocabulário e estruturas comuns em TI.
+ \item Leitura de manuais, issues e APIs.}
+{Leitura guiada, exercícios de compreensão, glossário colaborativo.}
+{Testes de leitura (50\%), portfólio de textos (40\%), participação (10\%).}
+
+\PlanoDisciplina
+{Fundamentos em Negócios}{80}
+{Conceitos de administração, processos, modelos de negócio, noções de marketing e finanças para TI.}
+{\item Entender processos organizacionais e modelos de negócio.
+ \item Mapear requisitos de negócio para soluções de TI.}
+{\item Funções administrativas; processos e BPMN introdutório.
+ \item Modelos de negócio (Canvas) e proposição de valor.
+ \item Noções de marketing e finanças aplicadas a TI.
+ \item Casos regionais de Ariquemes.}
+{Estudos de caso, projeto curto com cliente real/mentoria.}
+{Projeto aplicado (50\%), relatório (30\%), participação (20\%).}
+
+% --- 2º Semestre
+\PlanoDisciplina
+{Estrutura de Dados I}{80}
+{Tipos abstratos de dados; listas, pilhas e filas; análise de complexidade; implementação.}
+{\item Implementar TADs e operações básicas.
+ \item Analisar eficiência de algoritmos simples.}
+{\item Revisão de recursão.
+ \item Listas encadeadas, pilhas e filas.
+ \item Análise assintótica (O, \Omega, \Theta).}
+{Aulas práticas, exercícios de implementação, projetos curtos.}
+{Provas práticas (50\%), listas (30\%), participação (20\%).}
+
+\PlanoDisciplina
+{Sistemas Operacionais}{80}
+{Conceitos, processos e threads, escalonamento, memória, sistemas de arquivos e E/S.}
+{\item Compreender princípios de SO.
+ \item Experimentar comandos e ferramentas de SO.}
+{\item Estrutura e funções do SO.
+ \item Processos, threads e escalonamento.
+ \item Memória virtual; sistemas de arquivos.
+ \item Práticas em Linux.}
+{Aulas expositivas, laboratório Linux, estudos de caso.}
+{Provas (40\%), práticas (40\%), participação (20\%).}
+
+\PlanoDisciplina
+{Fundamentos de Redes de Computadores}{80}
+{Modelo TCP/IP e OSI; endereçamento; roteamento; protocolos e serviços; noções de segurança.}
+{\item Compreender camadas, protocolos e serviços de rede.
+ \item Configurar cenários básicos.}
+{\item Camadas e protocolos; encapsulamento.
+ \item Endereçamento IPv4/IPv6, sub-redes.
+ \item Roteamento básico; serviços comuns.
+ \item Introdução à segurança de redes.}
+{Laboratórios de configuração (simuladores/ambiente real).}
+{Provas (40\%), práticas (40\%), participação (20\%).}
+
+\PlanoDisciplina
+{Engenharia de Software}{80}
+{Processos, requisitos, modelagem, qualidade e verificação/validação.}
+{\item Aplicar processos e técnicas de ES.
+ \item Especificar e modelar requisitos.}
+{\item Processos (ágil e tradicional).
+ \item Elicitação e requisitos (funcionais/não funcionais).
+ \item Modelagem (UML básica); testes e qualidade.}
+{Projetos em equipe; revisões por pares; ferramentas de gestão.}
+{Projeto (50\%), provas (30\%), participação (20\%).}
+
+\PlanoDisciplina
+{Integração IFRO (Projetos Pesquisa, Extensão e Ensino)}{40}
+{Projeto de extensão/pesquisa/ensino interdisciplinar com cliente/comunidade.}
+{\item Planejar e executar projeto de extensão.
+ \item Trabalhar em equipe e comunicar resultados.}
+{\item Diagnóstico de demanda externa.
+ \item Planejamento e execução do projeto.
+ \item Entrega de produto/relatório à comunidade.}
+{Aprendizagem baseada em projetos (ABP) com mentorias.}
+{Produto/relatório (60\%), apresentação (30\%), participação (10\%).}
+
+\PlanoDisciplina
+{Metodologia Científica}{40}
+{Método científico, ética, tipos de pesquisa, técnicas de escrita e apresentação acadêmica.}
+{\item Elaborar projetos e relatórios científicos.
+ \item Aplicar normas e boas práticas de pesquisa.}
+{\item Tipos de pesquisa; problema, objetivos e hipóteses.
+ \item Coleta e análise de dados; referências; ABNT.}
+{Oficinas de escrita; revisão por pares; seminários.}
+{Projeto de TCC (40\%), produções (40\%), participação (20\%).}
+
+% --- Templates prontos para os demais planos (3º ao 6º)
+\section*{Modelos de Planos (3º ao 6º Semestres)}
+\addcontentsline{toc}{section}{Modelos de Planos (3º ao 6º Semestres)}
+\noindent Use o modelo abaixo para completar rapidamente cada componente restante:
+\begin{itemize}
+\item \textbf{Estrutura de Dados II (\ch{80})} — \placeholder{Ementa, objetivos, conteúdo, metodologia, avaliação.}
+\item \textbf{Linguagens de Programação (\ch{80})} — \placeholder{...}
+\item \textbf{Banco de Dados (\ch{80})} — \placeholder{...}
+\item \textbf{Serviços de Redes (\ch{80})} — \placeholder{...}
+\item \textbf{Laboratório de Software I (\ch{80})} — \placeholder{...}
+\item \textbf{Programação OO e Arquitetura de Software (\ch{80})} — \placeholder{...}
+\item \textbf{Programação Mobile I (\ch{80})} — \placeholder{...}
+\item \textbf{Programação Web: Front-end (\ch{80})} — \placeholder{...}
+\item \textbf{Programação Web: Back-end (\ch{80})} — \placeholder{...}
+\item \textbf{Laboratório de Software II (\ch{80})} — \placeholder{...}
+\item \textbf{DevOps e Cloud (\ch{80})} — \placeholder{...}
+\item \textbf{Tópicos Especiais I (\ch{80})} — \placeholder{...}
+\item \textbf{Optativa I (\ch{40})} — \placeholder{...}
+\item \textbf{Orientações TCC (\ch{40})} — \placeholder{...}
+\item \textbf{Programação Mobile II (\ch{80})} — \placeholder{...}
+\item \textbf{Laboratório de Software III (\ch{80})} — \placeholder{...}
+\item \textbf{Tópicos Especiais II (\ch{80})} — \placeholder{...}
+\item \textbf{Optativa II (\ch{80})} — \placeholder{...}
+\item \textbf{Inteligência Artificial (\ch{80})} — \placeholder{...}
+\item \textbf{Empreendedorismo e Inovação (\ch{80})} — \placeholder{...}
+\item \textbf{Laboratório de Software IV (\ch{80})} — \placeholder{...}
+\end{itemize}
+
